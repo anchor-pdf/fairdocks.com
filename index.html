@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fairdock Apps: Windows apps for old files, e-invoices and PDFs</title>
-<meta name="description" content="Small Windows apps that open the files old programs left behind: Publisher, FreeHand and old e-mail archives, e-invoices from Germany, Belgium and France, and a free PDF editor. Everything runs on your own PC.">
+<meta name="description" content="Small Windows apps that open the files old programs left behind: Publisher, FreeHand, InfoPath and old e-mail archives, e-invoices from Germany, Belgium, France and Spain, and a free PDF editor. Everything runs on your own PC.">
 <link rel="canonical" href="https://www.fairdocks.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0e4430">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.fairdocks.com/">
 <meta property="og:title" content="Fairdock Apps: open the files your old programs left behind">
-<meta property="og:description" content="Windows apps for Publisher, FreeHand and old e-mail archives, e-invoices and PDFs. Nothing is uploaded.">
+<meta property="og:description" content="Windows apps for Publisher, FreeHand, InfoPath and old e-mail archives, e-invoices and PDFs. Nothing is uploaded.">
 <meta property="og:image" content="https://www.fairdocks.com/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,7 +22,9 @@
 {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"Letterlight","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows","url":"https://letterlight.fairdocks.com/","offers":{"@type":"Offer","price":"4.99","priceCurrency":"EUR"},"publisher":{"@id":"https://www.fairdocks.com/#org"}}},
 {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Klarbeleg","applicationCategory":"BusinessApplication","operatingSystem":"Windows","url":"https://klarbeleg.fairdocks.com/","offers":{"@type":"Offer","price":"4.99","priceCurrency":"EUR"},"publisher":{"@id":"https://www.fairdocks.com/#org"}}},
 {"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"Fairdock Invoice Viewer: Peppol","applicationCategory":"BusinessApplication","operatingSystem":"Windows","url":"https://peppol.fairdocks.com/","offers":{"@type":"Offer","price":"4.99","priceCurrency":"EUR"},"publisher":{"@id":"https://www.fairdocks.com/#org"}}},
-{"@type":"ListItem","position":7,"item":{"@type":"SoftwareApplication","name":"Fairdock Lecteur Factur-X","applicationCategory":"BusinessApplication","operatingSystem":"Windows","url":"https://factur-x.fairdocks.com/","offers":{"@type":"Offer","price":"4.99","priceCurrency":"EUR"},"publisher":{"@id":"https://www.fairdocks.com/#org"}}}
+{"@type":"ListItem","position":7,"item":{"@type":"SoftwareApplication","name":"Fairdock Lecteur Factur-X","applicationCategory":"BusinessApplication","operatingSystem":"Windows","url":"https://factur-x.fairdocks.com/","offers":{"@type":"Offer","price":"4.99","priceCurrency":"EUR"},"publisher":{"@id":"https://www.fairdocks.com/#org"}}},
+{"@type":"ListItem","position":8,"item":{"@type":"SoftwareApplication","name":"Fairdock Visor Facturae","applicationCategory":"BusinessApplication","operatingSystem":"Windows","url":"https://facturae.fairdocks.com/","offers":{"@type":"Offer","price":"4.99","priceCurrency":"EUR"},"publisher":{"@id":"https://www.fairdocks.com/#org"}}},
+{"@type":"ListItem","position":9,"item":{"@type":"SoftwareApplication","name":"Fairdock InfoPath Viewer","applicationCategory":"BusinessApplication","operatingSystem":"Windows","url":"https://infopath.fairdocks.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@id":"https://www.fairdocks.com/#org"}}}
 ]}]}</script>
 <script>/* old links to sections of the Anchor PDF page, such as /#tools, now open that page */(function(){var h=location.hash.slice(1);if(/^(features|redact|privacy|tools|compare|organisations|pricing|faq|demo|peek|write|protect|night)$/.test(h))location.replace("anchor-pdf/#"+h)})()</script>
 <style>
@@ -82,7 +84,7 @@ p{margin:0}
 .group+.group{margin-top:clamp(44px,5vw,72px)}
 .group>h3{font-size:22px;display:flex;align-items:center;gap:12px;margin-bottom:6px}
 .group>p{color:var(--muted);margin-bottom:22px;max-width:70ch}
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .tile{display:flex;flex-direction:column;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--shadow)}
 .tile .top{display:flex;gap:16px;align-items:center}
 .tile .top img{width:60px;height:60px;border-radius:14px;flex:none}
@@ -92,7 +94,6 @@ p{margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--green-soft);color:var(--green)}
 .chip.free{background:var(--yellow);color:var(--yellow-ink)}
-.chip.soon{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:400}
 .tile .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
 .tile .acts .btn{min-height:40px;padding:0 16px;font-size:15px}
 .feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;background:var(--deep);color:#fff;border-radius:22px;padding:clamp(24px,3.4vw,44px);box-shadow:var(--shadow)}
@@ -128,7 +129,7 @@ footer a:hover{text-decoration:underline}
 .fbrand+p{margin-top:12px;max-width:34ch}
 .fine{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;padding-bottom:40px;display:grid;gap:8px;font-size:14px}
 .fine a{text-decoration:underline}
-@media (max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{grid-template-columns:minmax(0,1fr)}.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:1000px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{grid-template-columns:minmax(0,1fr)}.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:680px){.nav{display:none}.tiles,.ways,.facts{grid-template-columns:minmax(0,1fr)}.help{grid-template-columns:minmax(0,1fr)}.fcols{grid-template-columns:minmax(0,1fr)}.tile .acts .btn,.feature .acts .btn{flex:1 1 100%}}
 @media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
 </style>
@@ -151,7 +152,7 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <p class="eyebrow">Fairdock Apps</p>
     <h1>Open the files your old programs left behind.</h1>
-    <p class="lead">Small Windows apps for files that are hard to open today: Publisher and FreeHand designs, old e-mail archives and e-invoices. And a free PDF editor. Each one works on your own PC.</p>
+    <p class="lead">Small Windows apps for files that are hard to open today: Publisher and FreeHand designs, InfoPath forms, old e-mail archives and e-invoices. And a free PDF editor. Each one works on your own PC.</p>
     <div class="btns"><a class="btn y" href="#apps">See the apps</a><a class="btn o" href="#how">How they work</a></div>
     <ul class="facts">
       <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span><b>On your PC</b>Your files are read on your own computer</span></li>
@@ -166,7 +167,7 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="head">
       <h2>The apps</h2>
-      <p>Every app has its own website with screenshots, sample files and the full list of what it opens. The paid apps cost €4.99 once in the Microsoft Store, and you can try each one free for 7 days.</p>
+      <p>Every app has its own website with screenshots, sample files and the full list of what it opens. What you pay, if anything, is on each tile. It is always one payment in the Microsoft Store, never a subscription.</p>
     </div>
 
     <div class="group">
@@ -203,8 +204,14 @@ footer a:hover{text-decoration:underline}
         <article class="tile" data-store="9NB7BC0SPWG9" aria-labelledby="t-letterlight">
           <div class="top"><img src="img/apps/letterlight.svg" alt="" width="60" height="60"><div><h4 id="t-letterlight">Letterlight</h4><p class="opens">E-mail archives (.pst, .ost, .olm, .dbx, .mbox, .eml, .msg)</p></div></div>
           <p class="desc">Opens old Outlook, Outlook Express, Thunderbird and Apple Mail archives. Search all your old mail, see every attachment at a glance and save what matters.</p>
-          <div class="chips"><span class="chip">€4.99 once</span><span class="chip">7 days free</span><span class="chip soon">Coming to the Microsoft Store</span></div>
-          <div class="acts"><a class="btn line" href="https://letterlight.fairdocks.com/">Visit the Letterlight website</a></div>
+          <div class="chips"><span class="chip">€4.99 once</span><span class="chip">7 days free</span></div>
+          <div class="acts"><a class="btn" href="https://apps.microsoft.com/detail/9NB7BC0SPWG9?cid=site-home-letterlight">Get it from Microsoft</a><a class="btn line" href="https://letterlight.fairdocks.com/">Visit the Letterlight website</a></div>
+        </article>
+        <article class="tile" data-store="9PK774WW3SGV" aria-labelledby="t-infopath">
+          <div class="top"><img src="img/apps/infopath.svg" alt="" width="60" height="60"><div><h4 id="t-infopath">Fairdock InfoPath Viewer</h4><p class="opens">InfoPath forms (.xml, .xsn, .zip from SharePoint)</p></div></div>
+          <p class="desc">Microsoft stopped supporting InfoPath on 14 July 2026. This app still shows the forms in their original layout and puts a whole folder in one Excel workbook or PDF. You can read forms with it, not fill them in.</p>
+          <div class="chips"><span class="chip free">Free to read forms</span><span class="chip">Exports €9.99 once</span></div>
+          <div class="acts"><a class="btn" href="https://apps.microsoft.com/detail/9PK774WW3SGV?cid=site-home-infopath">Get it from Microsoft</a><a class="btn line" href="https://infopath.fairdocks.com/">Visit the InfoPath Viewer website</a></div>
         </article>
       </div>
     </div>
@@ -231,6 +238,12 @@ footer a:hover{text-decoration:underline}
           <div class="chips"><span class="chip">€4.99 once</span><span class="chip">7 days free</span></div>
           <div class="acts"><a class="btn" href="https://apps.microsoft.com/detail/9P5QWVS4W645?cid=site-home-facturx">Get it from Microsoft</a><a class="btn line" href="https://factur-x.fairdocks.com/" hreflang="fr">Website (in French)</a></div>
         </article>
+        <article class="tile" data-store="9NNR5XBH677T" aria-labelledby="t-facturae">
+          <div class="top"><img src="img/apps/facturae.svg" alt="" width="60" height="60"><div><h4 id="t-facturae">Fairdock Visor Facturae</h4><p class="opens">Spain: Facturae, UBL, CII</p></div></div>
+          <p class="desc">Opens Spanish e-invoices as a readable invoice and checks the totals, VAT, IRPF, NIF numbers and DIR3 codes. It names who signed the file, but does not verify the signature.</p>
+          <div class="chips"><span class="chip">€4.99 once</span><span class="chip">7 days free</span></div>
+          <div class="acts"><a class="btn" href="https://apps.microsoft.com/detail/9NNR5XBH677T?cid=site-home-facturae">Get it from Microsoft</a><a class="btn line" href="https://facturae.fairdocks.com/" hreflang="es">Website (in Spanish)</a></div>
+        </article>
       </div>
     </div>
   </div>
@@ -245,7 +258,7 @@ footer a:hover{text-decoration:underline}
     <ul class="ways">
       <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><b>Your files stay on your PC</b><span>The apps read your files on your own computer. Nothing is uploaded, and you never make an account.</span></li>
       <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M9 12l2 2 4-4"/></svg></span><b>Your originals stay as they are</b><span>The viewers only read your files. When you save something, you get a new file next to the old one.</span></li>
-      <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg></span><b>Pay once, or nothing</b><span>Anchor PDF is free and open source. The other apps cost €4.99 once in the Microsoft Store after 7 days free. No subscription.</span></li>
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg></span><b>Pay once, or nothing</b><span>Anchor PDF is free and open source. For the others you pay once in the Microsoft Store, and you can use each one before you pay.</span></li>
       <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></span><b>Installed from the Microsoft Store</b><span>Microsoft checks every app and every update before it reaches you, and installs and removes it cleanly.</span></li>
     </ul>
   </div>
@@ -267,12 +280,12 @@ footer a:hover{text-decoration:underline}
 <footer>
   <div class="wrap fcols">
     <div><a class="brand fbrand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d6b47"/><path d="M7 11.5h18M10.5 11.5v9M16 11.5v9M21.5 11.5v9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M6.5 24.5c1.6-1.6 3.2-1.6 4.8 0s3.2 1.6 4.8 0 3.2-1.6 4.8 0 3.2 1.6 4.8 0" fill="none" stroke="#ffd400" stroke-width="2.4" stroke-linecap="round"/></svg>Fairdock</a><p>Software that works on your own device.</p></div>
-    <div><h3>Apps</h3><ul><li><a href="anchor-pdf/">Anchor PDF (PDF editor)</a></li><li><a href="https://trifold.fairdocks.com/">Trifold (.pub)</a></li><li><a href="https://penstroke.fairdocks.com/">Penstroke (.fh)</a></li><li><a href="https://letterlight.fairdocks.com/">Letterlight (e-mail)</a></li></ul></div>
-    <div><h3>E-invoices</h3><ul><li><a href="https://klarbeleg.fairdocks.com/" hreflang="de">Klarbeleg (Germany)</a></li><li><a href="https://peppol.fairdocks.com/" hreflang="nl">Peppol (Belgium)</a></li><li><a href="https://factur-x.fairdocks.com/" hreflang="fr">Factur-X (France)</a></li></ul></div>
+    <div><h3>Apps</h3><ul><li><a href="anchor-pdf/">Anchor PDF (PDF editor)</a></li><li><a href="https://trifold.fairdocks.com/">Trifold (.pub)</a></li><li><a href="https://penstroke.fairdocks.com/">Penstroke (.fh)</a></li><li><a href="https://letterlight.fairdocks.com/">Letterlight (e-mail)</a></li><li><a href="https://infopath.fairdocks.com/">InfoPath Viewer (.xml, .xsn)</a></li></ul></div>
+    <div><h3>E-invoices</h3><ul><li><a href="https://klarbeleg.fairdocks.com/" hreflang="de">Klarbeleg (Germany)</a></li><li><a href="https://peppol.fairdocks.com/" hreflang="nl">Peppol (Belgium)</a></li><li><a href="https://factur-x.fairdocks.com/" hreflang="fr">Factur-X (France)</a></li><li><a href="https://facturae.fairdocks.com/" hreflang="es">Facturae (Spain)</a></li></ul></div>
     <div><h3>Help</h3><ul><li><a href="mailto:support@fairdocks.com">support@fairdocks.com</a></li><li><a href="https://github.com/anchor-pdf/anchor-pdf">Anchor PDF source code</a></li></ul></div>
   </div>
   <div class="wrap fine">
-    <p>© 2026 Fairdock Apps. Microsoft, Outlook and Publisher are trademarks of Microsoft. FreeHand is a trademark of Adobe. Fairdock apps are independent and are not affiliated with or endorsed by them.</p>
+    <p>© 2026 Fairdock Apps. Microsoft, InfoPath, Outlook, Publisher and SharePoint are trademarks of Microsoft. FreeHand is a trademark of Adobe. Fairdock apps are independent and are not affiliated with or endorsed by them.</p>
     <p>This website uses no cookies and no analytics, and loads nothing from other servers. It is hosted on GitHub Pages, which logs visitors' IP addresses for security (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>). Each app has its own privacy policy on its website.</p>
   </div>
 </footer>
